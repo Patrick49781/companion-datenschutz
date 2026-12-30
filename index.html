@@ -29,7 +29,7 @@
 <body>
 <main>
 <h1>Datenschutzerklärung</h1>
-<p class="stand">Annes Digital Companion (Handy-App und Wear-OS-Uhr-App) · Stand: 27.11.2026</p>
+<p class="stand">Annes Digital Companion (Handy-App und Wear-OS-Uhr-App) · Stand: 30.12.2026</p>
 
 <p>Annes Digital Companion zeigt dir mit einem kleinen Tier, wie du bei Schritten, Kalorien und Wasser im
 Verhältnis zu deinen eigenen Zielen stehst. Die App gibt keine medizinischen Empfehlungen.</p>
@@ -37,8 +37,8 @@ Verhältnis zu deinen eigenen Zielen stehst. Die App gibt keine medizinischen Em
 <h2>Deine Daten bleiben auf deinen Geräten</h2>
 <p>Es gibt keinen Server, kein Konto und keine Analyse-, Absturz- oder Werbedienste. Die App hat keine
 Berechtigung für das Internet. Einträge, Ziele und Einstellungen liegen auf deinem Handy; die Uhr hat eine Kopie
-der letzten zwei Tage und deine noch nicht übertragenen Einträge. Die Datenbank ist von der Android-Cloud-Sicherung
-ausgeschlossen.</p>
+von bis zu 30 Tagen und deine noch nicht übertragenen Einträge. Die Datenbank ist von der Android-Cloud-Sicherung
+ausgeschlossen. Beim Umzug auf ein neues Gerät kann Android sie direkt von Gerät zu Gerät übertragen.</p>
 
 <h2>Zwischen Uhr und Handy</h2>
 <p>Uhr und Handy tauschen Einträge, Ziele und Einstellungen über die Wearable Data Layer API der
@@ -48,6 +48,11 @@ App hat darauf keinen Zugriff.</p>
 
 <h2>Deine Ziele</h2>
 <p>Deine Ziele und Einträge, auch eigene Ziele, werden nur auf deinen Geräten gespeichert und nur zwischen Handy und Uhr abgeglichen.</p>
+
+<h2>Zifferblätter</h2>
+<p>Setzt du auf der Uhr ein Feld dieser App in ein Zifferblatt ein, gibt Android dem Zifferblatt, was dieses Feld zeigt:
+dein Wesen, sein Level oder deine Ziele mit dem Stand von heute, auch Schritte. Stammt das Zifferblatt von einem anderen
+Anbieter, gilt dafür dessen Datenschutzerklärung. Ohne ein solches Feld bekommt kein Zifferblatt Daten.</p>
 
 <h2>Health Connect</h2>
 <p>Nur wenn du es je Metrik einschaltest und im Berechtigungsdialog von Android zustimmst. Die App fragt genau
@@ -69,21 +74,28 @@ diese Berechtigungen an:</p>
       einschaltest.</td></tr>
   </tbody>
 </table>
-<p>Gelesene Daten gibt die App nie weiter und schreibt sie nicht zurück. Sie verlassen deine Geräte nicht,
-außer auf dem Weg zwischen Handy und Uhr wie oben beschrieben.</p>
+<p>Gelesene Daten schreibt die App nicht zurück und gibt sie nicht weiter, außer an ein Zifferblatt, in das du selbst ein
+Feld der App einsetzt. Deine Geräte verlassen sie nur auf dem Weg zwischen Handy und Uhr wie oben beschrieben.</p>
 
 <h2>Schritte auf der Uhr</h2>
 <p>Auf der Uhr liest die App mit deiner Erlaubnis die Schrittzahl des Tages über die Gesundheitsdienste der Uhr. Sie bleibt auf deinen Geräten und wird nur zwischen Handy und Uhr abgeglichen.</p>
 
-<h2>Sicherungsdatei</h2>
-<p>Eine Sicherung deines Wesens erstellst du selbst in den Einstellungen und speicherst sie, wo du willst, über
-den Dateidialog von Android. Die Datei enthält Gesundheitswerte (deinen Fortschritt bei Schritten, Kalorien und
-Wasser). Die App lädt sie nirgends hoch; wohin sie gelangt, bestimmst du.</p>
+<h2>Sicherungen</h2>
+<p>Die App legt jeden Tag einen Stand deiner Daten an, mit deinen Gesundheitswerten. Er liegt nur im privaten Speicher
+der App auf deinem Handy und kommt weder in die Cloud-Sicherung von Android noch auf ein neues Gerät. Behalten werden
+die letzten drei Tage und je ein Stand aus den vier Wochen davor, dazu die letzten drei Kopien von vor einer
+Wiederherstellung. Enthält ein älterer Stand oder eine ältere Kopie mehr als die neueren, bleiben sie zusätzlich. Stellst
+du einen anderen Bestand wieder her, bleiben vom vorherigen höchstens zwei Stände. War eine Datenbank beschädigt, bleibt sie auf dem Handy liegen, bis du alle Daten löschst.</p>
+<p>Eine Sicherungsdatei erstellst du selbst in den Einstellungen und speicherst sie, wo du willst, über den
+Dateidialog von Android. Auch sie enthält Gesundheitswerte (deine Einträge und deinen Fortschritt bei Schritten,
+Kalorien und Wasser). Die App lädt sie nirgends hoch; wohin sie gelangt, bestimmst du.</p>
 
 <h2>Du bestimmst</h2>
 <p>Jeder Abgleich lässt sich einzeln ausschalten. Berechtigungen verwaltest du in Health Connect; deine Einträge
 bleiben dabei in der App erhalten.</p>
-<p>„Alle Daten löschen“ in den Einstellungen löscht Einträge, Einstellungen und dein Wesen auf Handy und Uhr.
+<p>„Alle Daten löschen“ in den Einstellungen löscht Einträge, Einstellungen, dein Wesen und die automatischen
+Stände auf dem Handy; die Uhr folgt, sobald sie verbunden ist. Selbst gespeicherte Sicherungsdateien bleiben liegen.
+Einträge, die die App schon nach Health Connect geschrieben hat, bleiben dort und lassen sich dort löschen.
 Das Wesen kommt danach nur über eine Sicherungsdatei zurück. Auch das Deinstallieren der App entfernt alle Daten
 von dem jeweiligen Gerät.</p>
 
